@@ -1,0 +1,71 @@
+{
+  "model_type": "KerasLSTM",
+  "input_shape": [
+    15,
+    12
+  ],
+  "output_shape": [
+    5,
+    7
+  ],
+  "feature_columns": [
+    "cpu_utilization",
+    "memory_usage",
+    "db_connection_pool_usage",
+    "network_throughput_mbps",
+    "application_error_rate",
+    "neft_success_rate",
+    "imps_success_rate",
+    "rtgs_success_rate",
+    "avg_transaction_processing_time_ms",
+    "auth_success_rate",
+    "transaction_volume_per_hour",
+    "service_uptime"
+  ],
+  "target_kpis": [
+    "neft_success_rate",
+    "imps_success_rate",
+    "rtgs_success_rate",
+    "auth_success_rate",
+    "application_error_rate",
+    "avg_transaction_processing_time_ms",
+    "cpu_utilization"
+  ],
+  "metrics": {
+    "neft_success_rate": {
+      "avg_mae_h1_h5": 0.998,
+      "avg_rmse_h1_h5": 1.1502,
+      "h5_mae": 0.9975
+    },
+    "imps_success_rate": {
+      "avg_mae_h1_h5": 0.504,
+      "avg_rmse_h1_h5": 0.5814,
+      "h5_mae": 0.5036
+    },
+    "rtgs_success_rate": {
+      "avg_mae_h1_h5": 0.2449,
+      "avg_rmse_h1_h5": 0.285,
+      "h5_mae": 0.2449
+    },
+    "auth_success_rate": {
+      "avg_mae_h1_h5": 0.292,
+      "avg_rmse_h1_h5": 0.4167,
+      "h5_mae": 0.2919
+    },
+    "application_error_rate": {
+      "avg_mae_h1_h5": 1.1252,
+      "avg_rmse_h1_h5": 1.4623,
+      "h5_mae": 1.1297
+    },
+    "avg_transaction_processing_time_ms": {
+      "avg_mae_h1_h5": 21.4835,
+      "avg_rmse_h1_h5": 27.7683,
+      "h5_mae": 21.6685
+    },
+    "cpu_utilization": {
+      "avg_mae_h1_h5": 2.7494,
+      "avg_rmse_h1_h5": 3.2861,
+      "h5_mae": 2.7691
+    }
+  }
+}

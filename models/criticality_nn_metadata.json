@@ -1,0 +1,26 @@
+{
+  "model_type": "KerasDenseNN",
+  "keras_model_file": "criticality_nn.keras",
+  "preprocessor_file": "criticality_preprocessor.joblib",
+  "feature_columns": [
+    "cpu_utilization",
+    "memory_usage",
+    "db_connection_pool_usage",
+    "network_throughput_mbps",
+    "application_error_rate",
+    "neft_success_rate",
+    "imps_success_rate",
+    "rtgs_success_rate",
+    "avg_transaction_processing_time_ms",
+    "auth_success_rate",
+    "transaction_volume_per_hour",
+    "service_uptime"
+  ],
+  "classes": [
+    "Critical",
+    "Normal",
+    "Warning"
+  ],
+  "train_rows": 8064,
+  "test_rows": 2016
+}

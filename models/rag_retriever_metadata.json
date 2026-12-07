@@ -1,0 +1,20 @@
+{
+  "retrieval_method": "TF-IDF + Cosine Similarity",
+  "runbook_source": "incident_knowledge_base.txt",
+  "num_documents": 10,
+  "num_runbooks": 5,
+  "num_log_clusters": 5,
+  "vocab_size": 815,
+  "document_ids": [
+    "runbook::incident_knowledge_base.txt::0",
+    "runbook::incident_knowledge_base.txt::1",
+    "runbook::incident_knowledge_base.txt::2",
+    "runbook::incident_knowledge_base.txt::3",
+    "runbook::incident_knowledge_base.txt::4",
+    "log_cluster::0",
+    "log_cluster::1",
+    "log_cluster::2",
+    "log_cluster::3",
+    "log_cluster::4"
+  ]
+}

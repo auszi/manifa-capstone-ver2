@@ -1,0 +1,72 @@
+{
+  "model_type": "IsolationForest",
+  "feature_columns": [
+    "cpu_utilization",
+    "memory_usage",
+    "db_connection_pool_usage",
+    "network_throughput_mbps",
+    "application_error_rate",
+    "neft_success_rate",
+    "imps_success_rate",
+    "rtgs_success_rate",
+    "avg_transaction_processing_time_ms",
+    "auth_success_rate",
+    "transaction_volume_per_hour",
+    "service_uptime"
+  ],
+  "num_features": 12,
+  "contamination": 0.05,
+  "train_rows": 8064,
+  "test_rows": 2016,
+  "test_anomaly_rate_pct": 15.48,
+  "feature_baseline": {
+    "cpu_utilization": {
+      "mean": 50.4597,
+      "std": 14.3319
+    },
+    "memory_usage": {
+      "mean": 45.38,
+      "std": 12.7585
+    },
+    "db_connection_pool_usage": {
+      "mean": 40.3693,
+      "std": 12.529
+    },
+    "network_throughput_mbps": {
+      "mean": 251.721,
+      "std": 75.9313
+    },
+    "application_error_rate": {
+      "mean": 1.9927,
+      "std": 1.4163
+    },
+    "neft_success_rate": {
+      "mean": 97.9996,
+      "std": 1.1471
+    },
+    "imps_success_rate": {
+      "mean": 99.0138,
+      "std": 0.576
+    },
+    "rtgs_success_rate": {
+      "mean": 99.5021,
+      "std": 0.2895
+    },
+    "avg_transaction_processing_time_ms": {
+      "mean": 213.0947,
+      "std": 135.789
+    },
+    "auth_success_rate": {
+      "mean": 98.9653,
+      "std": 0.3819
+    },
+    "transaction_volume_per_hour": {
+      "mean": 5040.6519,
+      "std": 1505.7008
+    },
+    "service_uptime": {
+      "mean": 99.9993,
+      "std": 0.0668
+    }
+  }
+}

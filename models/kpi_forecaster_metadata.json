@@ -1,0 +1,58 @@
+{
+  "target_kpis": [
+    "neft_success_rate",
+    "imps_success_rate",
+    "rtgs_success_rate",
+    "auth_success_rate",
+    "application_error_rate",
+    "avg_transaction_processing_time_ms",
+    "cpu_utilization"
+  ],
+  "horizon": 5,
+  "num_features": 278,
+  "train_range": [
+    "2025-10-20 00:15:00",
+    "2025-10-25 14:22:00"
+  ],
+  "test_range": [
+    "2025-10-25 14:23:00",
+    "2025-10-26 23:54:00"
+  ],
+  "metrics": {
+    "neft_success_rate": {
+      "avg_mae_h1_h5": 1.0115,
+      "avg_rmse_h1_h5": 1.1756,
+      "h5_mae": 1.0067
+    },
+    "imps_success_rate": {
+      "avg_mae_h1_h5": 0.51,
+      "avg_rmse_h1_h5": 0.5919,
+      "h5_mae": 0.5066
+    },
+    "rtgs_success_rate": {
+      "avg_mae_h1_h5": 0.2479,
+      "avg_rmse_h1_h5": 0.2899,
+      "h5_mae": 0.2475
+    },
+    "auth_success_rate": {
+      "avg_mae_h1_h5": 0.2967,
+      "avg_rmse_h1_h5": 0.4203,
+      "h5_mae": 0.2979
+    },
+    "application_error_rate": {
+      "avg_mae_h1_h5": 1.1539,
+      "avg_rmse_h1_h5": 1.4743,
+      "h5_mae": 1.1504
+    },
+    "avg_transaction_processing_time_ms": {
+      "avg_mae_h1_h5": 25.2256,
+      "avg_rmse_h1_h5": 35.2756,
+      "h5_mae": 24.8562
+    },
+    "cpu_utilization": {
+      "avg_mae_h1_h5": 3.3051,
+      "avg_rmse_h1_h5": 4.242,
+      "h5_mae": 3.2355
+    }
+  }
+}
