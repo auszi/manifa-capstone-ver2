@@ -1,0 +1,25 @@
+# Core Data & Numerical Computing
+numpy>=1.26.0,<2.0.0
+pandas>=2.1.0
+scipy>=1.11.0
+joblib>=1.3.0
+
+# Classical ML & NLP
+scikit-learn>=1.4.0
+nltk>=3.8.1
+
+# Deep Learning (LSTM & Dense Neural Networks)
+tensorflow>=2.15.0
+
+# Visualization
+matplotlib>=3.8.0
+
+# LangChain, LangGraph & OpenAI Agent Orchestration
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+openai>=1.40.0
+python-dotenv>=1.0.0
+
+# Interactive Web Dashboard
+streamlit>=1.38.0
